@@ -1,1 +1,0 @@
-Can also be found in OCM's [GitHub](https://github.com/ICPI/OCM/issues/37).
