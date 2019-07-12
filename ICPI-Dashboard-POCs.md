@@ -5,16 +5,17 @@ ICPI Product POCs
 
 | **Dashboard** | **POC** |
 | --- | --- |
+| PPR | Aaron Chafetz |
 | DREAMS | [Kimi Sato](@kimisatoPC  ) |
-| OVC | [Katya Noykhovich](@shapaklyak ), [Erin Schelar](@erinschelar )  |
-| VMMC | [Couper Turkewitz](@Couper-T)  |
-| KP | [Travis Lim](@wvp3) |
+| OVC | [Erin Schelar](@erinschelar )  |
+| VMMC | Aliyah Abdul-Wakil|
+| KP | [Travis Lim](@wvp3), Mala Narasimhan |
 | Prevention Reference | [Kimi Sato](@kimisatoPC  ) |
-| TSD | [Aliyah Abdul-Wakil](@aliyahwakil ) |
-| Tx_Net_New | [Aliyah Abdul-Wakil](@aliyahwakil ) |
-| iTSD | [Imran Mujawar](@imujawar ) |
+| TB/HIV | Catherine Nichols |
+| HEI | Rebecca Hession |
+| TSD | [Aliyah Abdul-Wakil](@aliyahwakil ), Nicole Carloni|
 | Performance Trends | [Anubhuti Mishra](@anu87) |
 | SIMS POART | [Audrey Knutson](@aknute), [Shaylee Mehta](@mehtasp), [Rebecca Hession](@hessionra) |
 | CHIPS | [Shazad Ahmed](@shazadahmed10) |
-| HITS | [Shazad Ahmed](@shazadahmed10) |
-| Lab | [Erin Rottinghaus](@ERottinghaus) |
+| HITS | [Shazad Ahmed](@shazadahmed10), Randy Yee |
+| Lab | [Erin Rottinghaus](@ERottinghaus), Anubhuti Mishra |
